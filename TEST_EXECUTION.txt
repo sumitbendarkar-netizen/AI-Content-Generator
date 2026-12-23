@@ -1,0 +1,7 @@
+Command: python -m py_compile app.py config.py content_generator.py prompt_templates.py tests/*.py
+Result: PASSED
+
+Command: python -m pytest -q
+Result: 16 passed in 0.11s
+
+Dependency installation attempt: blocked by unavailable package-index network access. Tests executed using preinstalled pytest. Live API and Streamlit browser runtime not verified.

@@ -1,0 +1,1 @@
+One language. So many things to build. 🐍 Start with a few lines of Python and work your way toward automations, apps and data projects. Your next idea could be your next project—what will you create? #Python #CodingJourney #LearnToCode
